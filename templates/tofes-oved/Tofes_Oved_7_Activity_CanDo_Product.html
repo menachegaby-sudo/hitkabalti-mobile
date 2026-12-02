@@ -671,6 +671,19 @@ html:not(.mob) #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:
 html:not(.mob) #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
 html:not(.mob) #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
 html:not(.mob) #cd .cd-wide .cd-a{top:38px}
+html:not(.mob) #cd .cd-wide .cd-q,html:not(.mob) #cd .cd-wide .cd-a{overflow:visible}
+html:not(.mob) #cd .cd-wide .cd-q{display:flex;align-items:flex-start;gap:8px}
+html:not(.mob) #cd .cd-wide .cd-q .cd-qhead{flex:none;margin:0;float:none}
+html:not(.mob) #cd .cd-wide .cd-q .cd-qtext{flex:1;min-width:0}
+html:not(.mob) #cd .cd-email .cd-a{top:56px}
+html:not(.mob) #cd .cd-email .cd-tawrap,html:not(.mob) #cd .cd-email .cd-ta{height:62px}
+html:not(.mob) #cd .cd-email .cd-checks .cd-chk{line-height:14px;padding:0;font-size:12px;gap:5px}
+html:not(.mob) #cd .cd-email .cd-chk .bx{width:14px;height:14px}
+html:not(.mob) #cd .cd-email .cd-chk .ar{font-size:10.5px}
+html:not(.mob) #cd .cd-email .cd-fbline{font-size:11.5px;line-height:1.25}
+html:not(.mob) #cd .cd-email .cd-checks{gap:1px}
+html:not(.mob) #cd .cd-email .cd-side{gap:2px;width:292px}
+html:not(.mob) #cd .cd-email .cd-mail{width:378px}
 html:not(.mob) #cd .cd-form .cd-grid{row-gap:2px}
 html:not(.mob) #cd .cd-form .cd-row{margin-top:5px}
 html:not(.mob) #cd .cd-form .cd-btn{height:28px}
@@ -1862,6 +1875,8 @@ const Cando = (function(){
   function instrFor(i){
     const tx = $c(".cd-instr-tx"), t = T[i], txt = (t && t.qaShow && t.qa && !window.CD_INLINE_TR) ? t.qa : C.instr;   /* בנייד: אותה הוראה בכל המשימות (התרגום זמין ב-ع) */
     if (tx.textContent === txt && !window.CD_INLINE_TR) return;
+    /* the Arabic web font may arrive after the first fit – fit again once it is there */
+    if (!instrFor._f && document.fonts && document.fonts.ready){ instrFor._f = 1; document.fonts.ready.then(() => { tx.textContent = ""; instrFor(cur); }); }
     tx.textContent = txt; tx.style.fontSize = "";
     const box = $c(".cd-instr"); let fs = parseFloat(getComputedStyle(tx).fontSize) || 14.5;
     while (box.scrollHeight > box.clientHeight + 1 && fs > 11){ fs -= .5; tx.style.fontSize = fs + "px"; }
