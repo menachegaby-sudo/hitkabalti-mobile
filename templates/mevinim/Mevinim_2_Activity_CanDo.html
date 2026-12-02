@@ -2708,6 +2708,7 @@ html:not(.mob) #stage{width:720px;height:405px}
 
 /* template file (no unit): no home; skip only with a Can Do; no prev on the first screen */
 html.solo .mh .home{display:none!important}html.solo.nocd .mf .skip{display:none!important}html.solo.nocd.last .mf .next{display:none!important}
+/* template footer: next at the far left, the round icons + page dots together in the middle */.mf .next{order:-1}.mf .sq{order:1}.mf .sq.fs{margin-left:auto}.mf .mid{order:2;flex:0 1 auto;margin-right:auto;overflow:visible;padding:0 4px}.mf .skip{order:3}
 </style>
 <style>/* solo: no menu */ #homeBtn{display:none!important} .header-instruction{padding-right:16px!important}</style>
 </head>
