@@ -810,7 +810,7 @@ html:not(.mob) #cd .cd-sum .cd-dlrow .cd-card{min-width:180px;justify-content:ce
 </style>
 <script>window.CD_INLINE_TR = true;</script>
 <style id="solo-phone">html.mob #cd .cd-title{width:320px!important;justify-content:flex-start;padding-top:4px;gap:0}html.mob #cd .cd-title .t2{max-width:100%;margin-top:5px}html.mob #cd .cd-goal .ar{font-size:16.5px}</style>
-<style>html.solo #chl .ch-home,html.solo #chl .ch-tomenu{display:none!important}html.solo #chl .ch-goal .ic,html.solo #chl .ch-done .badge{background:#2E9E5B}html.solo #chl .ch-instr{padding:0 14px 0 12px!important}html.solo:not(.mob) #chl .ch-title{width:300px}html.solo:not(.mob) #chl .ch-instr{left:300px;font-size:14px;white-space:nowrap}html.solo:not(.mob) #chl .ch-goal{height:54px}html.solo:not(.mob) #chl .ch-goal .he{font-size:12.6px}html.solo:not(.mob) #chl .ch-goal .ar{font-size:13.6px;color:#1E1E1E}html.solo:not(.mob) #chl .ch-task{top:111px}html.solo:not(.mob) #chl .ch-full{top:137px}html.solo:not(.mob) #chl .ch-ta,html.solo:not(.mob) #chl .ch-side{top:139px;height:210px}html.solo:not(.mob) #chl .ch-done{top:107px}html.solo.mob #chl .ch-goal .ar{font-size:13.5px;color:#1E1E1E}html.solo #chl .ch-dl,html.solo #chl .ch-dlok{display:none!important}</style>
+<style>html.solo #chl .ch-home,html.solo #chl .ch-tomenu{display:none!important}html.solo #chl .ch-goal .ic,html.solo #chl .ch-done .badge{background:#2E9E5B}html.solo #chl .ch-instr{padding:0 14px 0 12px!important}html.solo:not(.mob) #chl .ch-title{width:300px}html.solo:not(.mob) #chl .ch-instr{left:300px;font-size:14px;white-space:nowrap}html.solo:not(.mob) #chl .ch-goal{height:54px}html.solo:not(.mob) #chl .ch-goal .he{font-size:12.6px}html.solo:not(.mob) #chl .ch-goal .ar{font-size:13.6px;color:#1E1E1E}html.solo:not(.mob) #chl .ch-task{top:111px}html.solo:not(.mob) #chl .ch-full{top:137px}html.solo:not(.mob) #chl .ch-ta,html.solo:not(.mob) #chl .ch-side{top:139px;height:210px}html.solo:not(.mob) #chl .ch-done{top:107px}html.solo.mob #chl .ch-goal .ar{font-size:13.5px;color:#1E1E1E}</style>
 
 <style id="solo-css">
 html.solo .menu,html.solo .divider,html.solo .dot-wrap,html.solo .lbl-act,html.solo .seg{display:none!important}
@@ -2549,7 +2549,7 @@ if (q.get("demo") === "1"){
    activity+Can Do: הבא / סיימו / "انتقلوا إلى مهمّة Can Do" → the Can Do; "السابق" on its first task → back to the activity
    Can Do only    : the Can Do stays open; "סיימו" saves and shows the summary again */
 (function(){
-  var PARTS = {"activity": false, "cando": false, "product": false, "card": false, "download": true, "challenge": true, "frame": false}, A = byId("a1");
+  var PARTS = {"activity": false, "cando": false, "product": true, "card": false, "download": true, "challenge": true, "frame": false}, A = byId("a1");
   function toCando(){ closeFrame(); Cando.open(A, function(){ toCando(); }); }
   function toActivity(){ var r = document.getElementById("cd"); if (r) r.classList.remove("open"); launch(A); }
   window.__soloBack = PARTS.activity ? toActivity : null;
