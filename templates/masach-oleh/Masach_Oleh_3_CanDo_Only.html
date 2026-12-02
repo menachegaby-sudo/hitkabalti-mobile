@@ -747,6 +747,9 @@ html.solo.mob .cover{left:0;top:47px;width:780px;height:261px}
 html.solo.mob .main-btn{left:0;top:308px;width:780px;height:52px}
 html.solo.mob .card-btn{top:58px;margin-left:0}
 html.solo.nocard .card-btn,html.solo.nocard #cd .cd-card{display:none!important}
+html.solo #cd .cd-home{display:none!important}
+html.solo #cd .cd-instr{padding-right:14px}
+html.solo.withact #cd .cd-prev[hidden]{display:inline-flex!important}
 </style>
 </head>
 <body>
@@ -1403,7 +1406,7 @@ const Cando = (function(){
 
   function wire(){
     $c(".cd-home").addEventListener("click", () => close(false));
-    $c(".cd-prev").addEventListener("click", () => { if (cur > 0) show(cur - 1); });
+    $c(".cd-prev").addEventListener("click", () => { if (cur > 0) show(cur - 1); else if (window.__soloBack) window.__soloBack(); });
     $c(".cd-next").addEventListener("click", () => { if (T[cur] && T[cur].solved) show(cur + 1); });
     $c(".cd-fs").addEventListener("click", () => toggleFs());
     $c(".cd-fin").addEventListener("click", () => close(true));
@@ -2438,6 +2441,23 @@ if (q.get("demo") === "1"){
   r3.append(mk("איפוס", () => Gate.reset()), mk("הפעל אנימציה", () => playIntro()));
   d.append(r1, r2, r3);
 }
+
+/* ===== solo: טמפלייט אחד – בלי תפריט, בלי מסך פתיחה, בלי אייקון בית =====
+   activity only  : the activity stays open (no home / הקודם / הבא)
+   activity+Can Do: הבא / סיימו / "انتقلوا إلى مهمّة Can Do" → the Can Do; "السابق" on its first task → back to the activity
+   Can Do only    : the Can Do stays open; "סיימו" saves and shows the summary again */
+(function(){
+  var PARTS = {"activity": false, "cando": true, "product": false, "card": true}, A = byId("a1");
+  function toCando(){ closeFrame(); Cando.open(A, function(){ toCando(); }); }
+  function toActivity(){ var r = document.getElementById("cd"); if (r) r.classList.remove("open"); launch(A); }
+  window.__soloBack = PARTS.activity ? toActivity : null;
+  /* every way out of the activity leads to the Can Do (or back into the activity) */
+  closeActivity = function(){ if (PARTS.cando) toCando(); else toActivity(); };
+  Gate.close = closeActivity;
+  /* after the whole page is parsed – the embedded activity comes after this script */
+  var start = function(){ if (PARTS.activity) toActivity(); else toCando(); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
 })();
 </script>
 
@@ -2615,17 +2635,6 @@ window.UILANG_CFG = {"def": window.MOB ? "ar" : "bi", "rules": []};
   window.UILANG = { dict: DICT, apply: apply, fit: fit, scan: scan };
 })();
 
-</script>
-<script>
-/* ===== solo: פעילות אחת בלי תפריט היחידה ===== */
-(function(){
-  var PARTS = {"activity": false, "cando": true, "product": false, "card": true}, A = Gate.activities[0];
-  var go = function(){ if (PARTS.activity) Gate.open(A.id, "start"); else Gate.openCando(A.id); };
-  var orig = Gate.mainAction;
-  Gate.mainAction = function(){ var st = Gate.state().button; if (st === "restart") return orig(); go(); };
-  /* opening the page goes straight into the activity (or the Can Do task) */
-  if (!/[?&]home=1/.test(location.search)) setTimeout(go, 60);
-})();
 </script>
 </body>
 </html>
