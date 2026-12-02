@@ -783,6 +783,8 @@ html.solo.mob .main-btn{left:0;top:308px;width:780px;height:52px}
 html.solo.mob .card-btn{top:58px;margin-left:0}
 html.solo.nocard .card-btn,html.solo.nocard #cd .cd-card{display:none!important}
 html.solo #cd .cd-home{display:none!important}
+/* no focus ring on the first answer when a task opens (it is focused automatically) */
+html.solo #cd .cd-opt:focus,html.solo #cd .cd-opt:focus-visible{outline:none!important}
 /* no start screen ever: the landing parts of the gate never show (no flash of the menu while the file opens) */
 html.solo #stage>.hdr-unit,html.solo #stage>.hdr-title,html.solo #stage>.cover,html.solo #stage>.main-btn,html.solo #stage>.fs-btn,html.solo #stage>.hdr-rule,html.solo #stage>.card-btn,html.solo #stage>.rs-pop,html.solo #stage>.unit-logo{display:none!important}
 html.solo #cd .cd-instr{padding-right:14px}
