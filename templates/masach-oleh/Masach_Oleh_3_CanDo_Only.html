@@ -676,14 +676,12 @@ html.mob .fs-btn.rs-btn{top:284px}
 html.mob .no-fs-btn .fs-btn.rs-btn{top:320px}
 html.mob #frameBox{width:780px;height:360px}
 html.mob #cd,html.mob #chl{width:780px;height:360px}
-html.mob #cd .cd-title{height:46px;width:320px!important}
+html.mob #cd .cd-title{height:46px;width:320px}
 html.mob #cd .cd-instr{right:320px;height:46px;left:320px!important;padding-left:10px!important}
 html.mob #cd .cd-home{top:8px}
 html.mob #cd .cd-goal{top:46px;height:38px}
 html.mob #cd .cd-goal .he{font-size:13.5px}
-html.mob #cd .cd-goal .ar{font-size:16.5px;line-height:1.3}
-html.mob #cd .cd-title{justify-content:flex-start;padding-top:4px;gap:0}
-html.mob #cd .cd-title .t2{max-width:100%;margin-top:5px}
+html.mob #cd .cd-goal .ar{font-size:15.5px;line-height:1.3}
 html.mob #cd .cd-goal.two{height:56px}
 html.mob #cd .cd-goal.two .tx{row-gap:3px;line-height:1.35}
 html.mob #cd .cd-body{top:95px;height:227px}
@@ -769,6 +767,7 @@ html.mob #chl .ch-foot{height:48px}
 html.mob #chl .ch-done{top:86px}
 </style>
 <script>window.CD_INLINE_TR = true;</script>
+<style id="solo-phone">html.mob #cd .cd-title{width:320px!important;justify-content:flex-start;padding-top:4px;gap:0}html.mob #cd .cd-title .t2{max-width:100%;margin-top:5px}html.mob #cd .cd-goal .ar{font-size:16.5px}</style>
 
 <style id="solo-css">
 html.solo .menu,html.solo .divider,html.solo .dot-wrap,html.solo .lbl-act,html.solo .seg{display:none!important}
@@ -1367,7 +1366,8 @@ const Cando = (function(){
     root.classList.add("open");
     /* גובה אחיד: שורת ה-descriptor תמיד בשורה אחת (הפונט קטן מעט אם צריך); פס המסוגלות – שורה אחת או שתיים */
     const t2 = $c(".cd-title .t2");
-    if (t2){ const tt = t2.parentNode, cs = getComputedStyle(tt), avail = tt.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
+    if (t2 && !document.documentElement.classList.contains("solo")){ let fs = 10.8; t2.style.fontSize = fs + "px"; while (t2.scrollWidth > t2.clientWidth + 1 && fs > 9.2){ fs -= .2; t2.style.fontSize = fs + "px"; } }
+    else if (t2){ const tt = t2.parentNode, cs = getComputedStyle(tt), avail = tt.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
       const over = () => { const w0 = t2.style.width, m0 = t2.style.maxWidth; t2.style.width = "max-content"; t2.style.maxWidth = "none"; const w = t2.getBoundingClientRect().width; t2.style.width = w0; t2.style.maxWidth = m0; return w > avail; };
       const fit = (fs, min) => { t2.style.fontSize = fs + "px"; while (over() && fs > min){ fs -= .2; t2.style.fontSize = fs + "px"; } };
       t2.classList.remove("short"); fit(10.8, 10);
