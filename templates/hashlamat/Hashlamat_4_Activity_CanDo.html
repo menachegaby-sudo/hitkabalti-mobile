@@ -2867,6 +2867,16 @@ html.in-unit .f-home,html.in-unit [data-act="home"],html.in-unit .s-home,html.in
 
 </style>
 <style>html.mob{--SW:780px;--SH:360px}</style>
+<style>/* computer layout */
+html:not(.mob) .act-complete .c-title{flex-basis:190px}
+html:not(.mob) .act-complete .c-sents{top:96px;bottom:75px}
+html:not(.mob) .act-complete .c-bank{top:338px}
+html:not(.mob) .act-complete .c-phrase.q1,html:not(.mob) .act-complete .c-phrase.r1{top:25px}
+html:not(.mob) .act-complete .c-phrase.q2,html:not(.mob) .act-complete .c-phrase.r2{top:45px}
+html:not(.mob) .act-complete .c-done{top:1px}
+html:not(.mob) .act-complete .c-done h3{font-size:23px;line-height:1.2}
+html:not(.mob) .act-complete .c-prev,html:not(.mob) .act-complete .c-next{bottom:8px}
+</style>
 <style>/* ===== גרסת נייד 780×360 ===== */
 html.mob .act-complete .c-header{height:46px}
 html.mob .act-complete .c-title{flex-basis:230px;font-size:19px}
@@ -3249,7 +3259,7 @@ MODULES.complete = function(root, cfg, media, host){
   /* רמקול מול השורה הראשונה של כל משפט (offsetTop = קואורדינטות הבמה, לא מושפע מ-scale) */
   function placeSpeakers(si){
     var sc = screens[si];
-    sc.idx.forEach(function(g){ views.spk[g].style.top = (sc.sents.offsetTop + views.sent[g].offsetTop - 46 + 2) + 'px'; });
+    sc.idx.forEach(function(g){ views.spk[g].style.top = (sc.sents.offsetTop + views.sent[g].offsetTop - (window.MOB ? 46 : 60) + 2) + 'px'; });
   }
 
   /* ---- ניווט ---- */
