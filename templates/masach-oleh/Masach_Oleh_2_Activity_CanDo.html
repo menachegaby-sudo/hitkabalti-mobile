@@ -1141,7 +1141,7 @@ const frameBox = $("frameBox"), frameLoader = $("frameLoader");
 function launch(a){
   closeFrame();
   frameAct = a;
-  const h = new URLSearchParams({ gate: "1", m: window.MOB ? "1" : "0", aid: a.id, fsok: fsAvail ? "1" : "0",
+  const h = new URLSearchParams({ gate: "1", m: window.MOB ? "1" : "0", solo: "1", cd: "1", aid: a.id, fsok: fsAvail ? "1" : "0",
     s: JSON.stringify(S.data[a.id] || null) });
   frame = document.createElement("iframe");
   frame.title = a.num + ". " + a.name;
