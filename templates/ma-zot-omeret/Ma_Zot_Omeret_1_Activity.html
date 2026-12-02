@@ -620,6 +620,31 @@ html.is-fs,html.is-fs body{background:#000}
 #cd .cd-sum .sc{margin-top:6px}
 #cd .cd-sum .cd-row{margin-top:10px;flex-wrap:wrap;gap:8px}
 #cd .cd-sum .cd-btn{font-size:16px;padding:5px 18px}
+/* ===== מוצר הקלטה עצמאי (record task עם sentences) ===== */
+#cd .cd-recx .cd-a{display:flex;flex-direction:column;gap:6px;padding:0}
+#cd .cd-rlist{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;background:#fff;border:1px solid #DADDE2;border-radius:10px;padding:4px 10px;scrollbar-width:thin}
+#cd .cd-rs{display:flex;align-items:flex-start;gap:8px;padding:5px 0;border-bottom:1px solid #EEF1F4}
+#cd .cd-rs:last-child{border-bottom:0}
+#cd .cd-rplay{flex:none;width:26px;height:26px;border-radius:50%;border:0;background:#376092;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;margin-top:1px}
+#cd .cd-rplay svg,#cd .cd-rbar .cd-btn svg{width:14px;height:14px;fill:currentColor;stroke:none}
+#cd .cd-rbar .cd-dl svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#cd .cd-rbar [hidden]{display:none!important}
+#cd .cd-rplay svg{fill:#fff}
+#cd .cd-rplay.on{background:#2E9E5B}
+#cd .cd-rtx{display:flex;flex-direction:column;min-width:0}
+#cd .cd-rtx .he{font-size:15px;line-height:1.35;color:#1E1E1E}
+#cd .cd-rtx .ar{font:13.5px/1.35 "Noto Sans Arabic",Arial,sans-serif;color:#555;direction:rtl}
+#cd .cd-rbar{flex:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#cd .cd-rbar .cd-btn{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 14px;font-size:14px}
+#cd .cd-rbar .cd-rrec svg{stroke:currentColor;fill:none;stroke-width:2.2}
+#cd .cd-rbar .cd-rrec.rec{background:#C62828;color:#fff;border-color:#C62828;animation:cdRec 1.2s ease-in-out infinite}
+@keyframes cdRec{50%{box-shadow:0 0 0 4px rgba(198,40,40,.25)}}
+#cd .cd-rbar .cd-rall.on,#cd .cd-rbar .cd-rmine.on{background:#E8F5EC;border-color:#2E9E5B}
+#cd .cd-rtime{font:600 14px Heebo,Arial,sans-serif;color:#C62828;min-width:34px}
+#cd .cd-rtime.msg{font:500 12.5px "Noto Sans Arabic",Heebo,Arial,sans-serif}
+#cd .cd-rtime.ok{color:#2E9E5B;font-weight:700}
+#cd .cd-rmsg{font-size:12.5px;line-height:1.3;min-height:0}
+#cd .cd-rmsg .ar{font-family:"Noto Sans Arabic",Arial,sans-serif;color:#555;margin-right:6px}
 </style>
 <style id="cd-desk">
 html:not(.mob) #cd .cd-title{width:320px!important;justify-content:flex-start;padding-top:6px;gap:0}
@@ -1191,6 +1216,9 @@ const Cando = (function(){
     fsIn:'<svg class="ic-enter" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>',
     fsOut:'<svg class="ic-exit" viewBox="0 0 24 24"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>',
     dl:'<svg viewBox="0 0 16 16"><path d="M8 2.5v7.5M4.8 7 8 10.2 11.2 7M3 13h10"/></svg>',
+    mic:'<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+    stop:'<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+    play:'<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
     card:'<svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="#FFD148"/><path d="M9 14l-2 7 5-2.5L17 21l-2-7"/></svg>'
   };
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
@@ -1212,6 +1240,18 @@ const Cando = (function(){
 
   function taskHtml(t, i, n){
     /* משימת הקלטה: חזרה למסך הסיכום של הפעילות (שם „הקליטו את עצמכם” – חיבור למקליט של מערכת הלמידה) */
+    if (t.type === "record" && t.sentences){
+      /* מוצר הקלטה עצמאי: המשפטים (עם השמעה לכל משפט ולכולם), הקלטה בדפדפן, השמעה והורדה של ההקלטה */
+      return `<div class="cd-task cd-wide cd-rec cd-recx" data-i="${i}">
+        <div class="cd-q">${qhead(t, i, n)}<div class="cd-qtext">${esc(t.q)}</div></div>
+        <div class="cd-a"><div class="cd-rlist">${t.sentences.map((x, k) => `<div class="cd-rs">${x.audio ? `<button type="button" class="cd-rplay" data-k="${k}" aria-label="השמעה">${IC.play}</button>` : ""}<div class="cd-rtx"><span class="he">${esc(x.he)}</span>${x.ar ? `<span class="ar" lang="ar">${esc(x.ar)}</span>` : ""}</div></div>`).join("")}</div>
+          <div class="cd-rbar">${t.audio ? `<button type="button" class="cd-btn ghost cd-rall" data-no-uil>${IC.play}<span>${BL("האזינו לכל המשפטים", "استمعوا إلى كل الجمل")}</span></button>` : ""}
+            <button type="button" class="cd-btn cd-rrec" data-no-uil>${IC.mic}<span>${BL("הקליטו את עצמכם", "سجّلوا أصواتكم")}</span></button>
+            <span class="cd-rtime" aria-live="polite"></span>
+            <button type="button" class="cd-btn ghost cd-rmine" data-no-uil hidden>${IC.play}<span>${BL("ההקלטה שלי", "تسجيلي")}</span></button>
+            <button type="button" class="cd-btn ghost cd-dl" data-no-uil hidden>${IC.dl}<span>${BL("הורדה", "تنزيل")}</span></button></div>
+</div></div>`;
+    }
     if (t.type === "record"){
       return `<div class="cd-task cd-wide cd-rec" data-i="${i}">
         <div class="cd-q">${qhead(t, i, n)}<div class="cd-qtext">${esc(t.q)}</div></div>
@@ -1429,6 +1469,7 @@ const Cando = (function(){
       const i = +el.dataset.i, t = T[i];
       if (t.type === "email") return wireEmail(el, t);
       if (t.type === "form") return wireForm(el, t);
+      if (t.type === "record" && t.sentences) return wireRec(el, t);
       if (t.type === "record"){
         el.querySelector(".cd-gosum").addEventListener("click", () => {
           persist(); const a = A;
@@ -1579,6 +1620,52 @@ const Cando = (function(){
     dl.addEventListener("click", () => Products.openEmployee(vals()));
   }
 
+  /* תוויות כפתורי ההקלטה לפי שפת הכפתורים של הקובץ (ar / bi / he) – בלי ui_lang, כי הן משתנות תוך כדי */
+  const BL = (he, ar) => { const m = (window.UILANG_CFG || {}).def || "bi"; return m === "ar" ? ar : m === "he" ? he : he + " | " + ar; };
+  /* ---- מוצר הקלטה: MediaRecorder (גם ב-iPhone: audio/mp4), השמעה והורדה ---- */
+  let recBlob = null;
+  function recDownload(){
+    if (!recBlob) return;
+    const ext = /mp4|m4a|aac/.test(recBlob.type) ? "m4a" : /ogg/.test(recBlob.type) ? "ogg" : "webm";
+    const a = document.createElement("a"); a.href = URL.createObjectURL(recBlob); a.download = "my-recording." + ext;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  }
+  function wireRec(el, t){
+    let player = null, rec = null, chunks = [], t0 = 0, tick = null, stream = null;
+    const btn = el.querySelector(".cd-rrec"), mine = el.querySelector(".cd-rmine"), dl = el.querySelector(".cd-dl"),
+      tm = el.querySelector(".cd-rtime"), lb = btn.querySelector("span");
+    const stopPlay = () => { try { player && player.pause(); } catch (e) {} el.querySelectorAll(".cd-rplay.on,.cd-rall.on").forEach(b => b.classList.remove("on")); };
+    const playUri = (uri, b) => { const again = b && b.classList.contains("on"); stopPlay(); if (again) return;
+      player = new Audio(uri); if (b){ b.classList.add("on"); player.onended = () => b.classList.remove("on"); }
+      const p = player.play(); if (p && p.catch) p.catch(() => {}); };
+    el.querySelectorAll(".cd-rplay").forEach(b => b.addEventListener("click", () => playUri(t.sentences[+b.dataset.k].audio, b)));
+    const all = el.querySelector(".cd-rall"); if (all) all.addEventListener("click", () => playUri(t.audio, all));
+    const fmt = s => Math.floor(s / 60) + ":" + ("0" + Math.floor(s % 60)).slice(-2);
+    /* הודעות קצרות ליד הכפתור (בשפת הכפתורים) */
+    const say = (he, ar, ok) => { tm.textContent = BL(he, ar); tm.classList.toggle("ok", !!ok); tm.classList.add("msg"); };
+    btn.addEventListener("click", async () => {
+      if (rec && rec.state === "recording"){ rec.stop(); return; }
+      stopPlay();
+      if (!navigator.mediaDevices || !window.MediaRecorder){ say("אין הקלטה בדפדפן הזה", "لا يمكن التسجيل في هذا المتصفّح"); return; }
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+      catch (e){ say("אשרו את המיקרופון", "اسمحوا باستخدام الميكروفون"); return; }
+      const mt = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm", "audio/ogg"].find(x => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x));
+      rec = mt ? new MediaRecorder(stream, { mimeType: mt }) : new MediaRecorder(stream); chunks = [];
+      rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        clearInterval(tick); stream.getTracks().forEach(x => x.stop());
+        recBlob = new Blob(chunks, { type: rec.mimeType || mt || "audio/webm" });
+        btn.classList.remove("rec"); lb.textContent = BL("הקליטו שוב", "سجّلوا من جديد"); mine.hidden = false; dl.hidden = false;
+        say("✓ " + fmt((Date.now() - t0) / 1000), "✓ " + fmt((Date.now() - t0) / 1000), true);
+        t.solved = true; persist(); nav(); play("ok");
+      };
+      rec.start(); t0 = Date.now(); btn.classList.add("rec"); lb.textContent = BL("עצרו", "إيقاف"); tm.textContent = "0:00"; tm.classList.remove("ok", "msg");
+      tick = setInterval(() => { tm.textContent = fmt((Date.now() - t0) / 1000); }, 250);
+    });
+    mine.addEventListener("click", () => { if (recBlob) playUri(URL.createObjectURL(recBlob), mine); });
+    dl.addEventListener("click", recDownload);
+  }
+
   /* פס ההוראה: משימה עם qaShow (כתיבת המייל) מציגה שם את התרגום המלא של ההוראה שלה */
   function instrFor(i){
     const tx = $c(".cd-instr-tx"), t = T[i], txt = (t && t.qaShow && t.qa && !window.CD_INLINE_TR) ? t.qa : C.instr;   /* בנייד: אותה הוראה בכל המשימות (התרגום זמין ב-ع) */
@@ -1600,7 +1687,8 @@ const Cando = (function(){
     if (isSum){
       const pt = T.find(t => t.product), d2 = $c(".cd-dl2");
       if (d2 && pt){ d2.hidden = !pt.solved;
-        d2.onclick = () => pt.type === "form" ? Products.openEmployee((mine().form) || {})
+        if (pt.type === "record") d2.hidden = !recBlob;
+        d2.onclick = () => pt.type === "record" ? recDownload() : pt.type === "form" ? Products.openEmployee((mine().form) || {})
                                              : Products.openEmail(((mine().mail) || {}).subject || "", ((mine().mail) || {}).body || "", pt); }
       const scored = T.filter(t => !t.product && t.type !== "record"), first = scored.filter(t => t.first).length;
       $c(".cd-sum .sc").hidden = !scored.length;   /* product only: no score line */
