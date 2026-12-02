@@ -645,6 +645,10 @@ html:not(.mob) #cd .cd-field,html:not(.mob) #cd .cd-qtext{position:relative}
 html:not(.mob) #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
 html:not(.mob) #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
 html:not(.mob) #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
+html:not(.mob) #cd .cd-wide .cd-a{top:38px}
+html:not(.mob) #cd .cd-form .cd-grid{row-gap:2px}
+html:not(.mob) #cd .cd-form .cd-row{margin-top:5px}
+html:not(.mob) #cd .cd-form .cd-btn{height:28px}
 html:not(.mob) #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px 16px}
 html:not(.mob) #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
 html:not(.mob) #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:44px;height:44px}
@@ -655,116 +659,116 @@ html:not(.mob) #cd .cd-sum .cd-dlrow{margin-top:8px}
 html:not(.mob) #cd .cd-sum .cd-dlrow .cd-card{min-width:180px;justify-content:center}
 </style>
 <style id="mob-css">
-html.mob #stage{width:780px;height:360px}
-html.mob .hdr-unit{width:380px;height:46px;font-size:22px}
-html.mob .hdr-title{left:381px;width:399px;height:46px;font-size:19px}
-html.mob .hdr-title .ar{font-size:19px}
-html.mob .menu{top:46px;width:380px;height:314px}
-html.mob .divider{left:380px;height:360px}
-html.mob .hdr-rule{top:46px;width:780px}
-html.mob .card-btn{top:56px;margin-left:190px;height:30px;padding:0 13px;gap:6px}
-html.mob .card-btn .ar{font-size:12px}
-html.mob .card-btn svg{width:15px;height:15px}
-html.mob .cover{left:381px;top:47px;width:399px;height:261px}
-html.mob .main-btn{left:381px;top:308px;width:399px;height:52px}
-html.mob .lbl-act{font-size:17.5px;line-height:20px}
-html.mob .dot-wrap,html.mob .dot{width:34px;height:34px}
-html.mob .dot-wrap{margin:-17px 0 0 -17px}
-html.mob .dot{font-size:16px}
-html.mob .fs-btn{top:320px}
-html.mob .fs-btn.rs-btn{top:284px}
-html.mob .no-fs-btn .fs-btn.rs-btn{top:320px}
-html.mob #frameBox{width:780px;height:360px}
-html.mob #cd,html.mob #chl{width:780px;height:360px}
-html.mob #cd .cd-title{height:46px;width:320px}
-html.mob #cd .cd-instr{right:320px;height:46px;left:320px!important;padding-left:10px!important}
-html.mob #cd .cd-home{top:8px}
-html.mob #cd .cd-goal{top:46px;height:38px}
-html.mob #cd .cd-goal .he{font-size:13.5px}
-html.mob #cd .cd-goal .ar{font-size:15.5px;line-height:1.3}
-html.mob #cd .cd-goal.two{height:56px}
-html.mob #cd .cd-goal.two .tx{row-gap:3px;line-height:1.35}
-html.mob #cd .cd-body{top:95px;height:227px}
-html.mob #cd .cd-goal.two ~ .cd-body{top:113px;height:209px}
-html.mob #cd .cd-goal .ic{background:#2E9E5B}
-html.mob #cd .cd-goal.two{justify-content:flex-start}
-html.mob #cd .cd-goal.two .tx{align-items:flex-start!important;text-align:right}
-html.mob #cd .cd-goal.two .tx>span{text-align:right}
-html.mob #cd .cd-q,html.mob #cd .cd-a{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-html.mob #cd .cd-trin{background:#fff;border:1.5px solid #376092;border-radius:8px;padding:4px 10px 5px;margin:4px 0 2px;
+:where(html.mob) #stage{width:780px;height:360px}
+:where(html.mob) .hdr-unit{width:380px;height:46px;font-size:22px}
+:where(html.mob) .hdr-title{left:381px;width:399px;height:46px;font-size:19px}
+:where(html.mob) .hdr-title .ar{font-size:19px}
+:where(html.mob) .menu{top:46px;width:380px;height:314px}
+:where(html.mob) .divider{left:380px;height:360px}
+:where(html.mob) .hdr-rule{top:46px;width:780px}
+:where(html.mob) .card-btn{top:56px;margin-left:190px;height:30px;padding:0 13px;gap:6px}
+:where(html.mob) .card-btn .ar{font-size:12px}
+:where(html.mob) .card-btn svg{width:15px;height:15px}
+:where(html.mob) .cover{left:381px;top:47px;width:399px;height:261px}
+:where(html.mob) .main-btn{left:381px;top:308px;width:399px;height:52px}
+:where(html.mob) .lbl-act{font-size:17.5px;line-height:20px}
+:where(html.mob) .dot-wrap,:where(html.mob) .dot{width:34px;height:34px}
+:where(html.mob) .dot-wrap{margin:-17px 0 0 -17px}
+:where(html.mob) .dot{font-size:16px}
+:where(html.mob) .fs-btn{top:320px}
+:where(html.mob) .fs-btn.rs-btn{top:284px}
+:where(html.mob) .no-fs-btn .fs-btn.rs-btn{top:320px}
+:where(html.mob) #frameBox{width:780px;height:360px}
+:where(html.mob) #cd,:where(html.mob) #chl{width:780px;height:360px}
+:where(html.mob) #cd .cd-title{height:46px;width:320px}
+:where(html.mob) #cd .cd-instr{right:320px;height:46px;left:320px!important;padding-left:10px!important}
+:where(html.mob) #cd .cd-home{top:8px}
+:where(html.mob) #cd .cd-goal{top:46px;height:38px}
+:where(html.mob) #cd .cd-goal .he{font-size:13.5px}
+:where(html.mob) #cd .cd-goal .ar{font-size:15.5px;line-height:1.3}
+:where(html.mob) #cd .cd-goal.two{height:56px}
+:where(html.mob) #cd .cd-goal.two .tx{row-gap:3px;line-height:1.35}
+:where(html.mob) #cd .cd-body{top:95px;height:227px}
+:where(html.mob) #cd .cd-goal.two ~ .cd-body{top:113px;height:209px}
+:where(html.mob) #cd .cd-goal .ic{background:#2E9E5B}
+:where(html.mob) #cd .cd-goal.two{justify-content:flex-start}
+:where(html.mob) #cd .cd-goal.two .tx{align-items:flex-start!important;text-align:right}
+:where(html.mob) #cd .cd-goal.two .tx>span{text-align:right}
+:where(html.mob) #cd .cd-q,:where(html.mob) #cd .cd-a{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+:where(html.mob) #cd .cd-trin{background:#fff;border:1.5px solid #376092;border-radius:8px;padding:4px 10px 5px;margin:4px 0 2px;
   font:500 14.5px/1.45 "Noto Sans Arabic",Arial,sans-serif;color:#1E1E1E;text-align:right;direction:rtl}
-html.mob #cd .cd-opts .cd-trin{margin:-2px 6px 2px}
-html.mob #cd .cd-trpop{display:none!important}
-html.mob #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px}
-html.mob #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
-html.mob #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:40px;height:40px}
-html.mob #cd .cd-sum>h2{grid-column:2;grid-row:1;justify-self:start;margin:0}
-html.mob #cd .cd-sum .sc{margin-top:6px;font-size:13px}
-html.mob #cd .cd-sum .sc .ar{display:inline;margin:0 10px 0 0}
-html.mob #cd .cd-sum .sc .ar:before{content:"|";margin-left:10px;color:#8a9bb0}
-html.mob #cd .cd-sum .cd-row{margin-top:8px}
-html.mob #cd .cd-sum .cd-btn{padding:1px 16px;line-height:1.35;font-size:15px}
-html.mob #cd .cd-sum .cd-dlrow{margin-top:6px}
-html.mob #cd .cd-sum .cd-dlrow .cd-btn{height:30px;padding:0 18px;align-items:center}
-html.mob #cd .cd-sum.on{padding-bottom:16px}
-html.mob #cd .cd-sum .cd-dlrow .cd-card{width:172px;justify-content:center;padding:0 10px}
-html.mob #cd .cd-q .cd-fb{margin-top:10px}
-html.mob #cd .cd-form .cd-row{flex-wrap:nowrap;align-items:center;margin-top:4px}
-html.mob #cd .cd-form .cd-fbline{flex:1 1 auto;min-width:0;font-size:12px;line-height:1.3}
-html.mob #cd .cd-recnote{font-size:11px;line-height:1.25}
-html.mob #cd .cd-rec .cd-a{gap:5px}
-html.mob #cd .cd-q{right:18px;top:10px;width:350px;bottom:4px}
-html.mob #cd .cd-a{left:16px;top:10px;width:380px;bottom:4px}
-html.mob #cd .cd-opts{gap:6px}
-html.mob #cd .cd-opt{min-height:38px;padding-top:6px;padding-bottom:6px}
-html.mob #cd .cd-fb{margin-top:6px}
-html.mob #cd .cd-foot{height:38px}
-html.mob #cd .cd-nav{top:5px;height:27px;font-size:15px}
-html.mob #cd .cd-fs{top:5px;width:28px;height:28px}
-html.mob #cd .cd-dots{top:12px}
-html.mob #cd .cd-wide .cd-a{top:36px}
-html.mob #cd .cd-wide .cd-q,html.mob #cd .cd-wide .cd-a{overflow:visible}
-html.mob #cd .cd-field{position:relative}
-html.mob #cd .cd-qtext{position:relative}
-html.mob #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
-html.mob #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
-html.mob #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
-html.mob #cd .cd-email .cd-mail{width:404px}
-html.mob #cd .cd-email .cd-side{width:338px;gap:3px}
-html.mob #cd .cd-email .cd-tawrap,html.mob #cd .cd-email .cd-ta{height:68px}
-html.mob #cd .cd-email .cd-chk{line-height:15px;padding:0}
-html.mob #cd .cd-tawrap,html.mob #cd .cd-ta{height:74px}
-html.mob #cd .cd-form .cd-grid{row-gap:1px}
-html.mob #cd .cd-form .cd-row{margin-top:3px}
-html.mob #cd .cd-form .cd-btn{height:28px}
-html.mob #cd .cd-field .cd-tr{height:18px;width:20px}
-html.mob #cd .cd-in{height:24px}
-html.mob #cd .cd-rec .cd-a{gap:8px;padding-top:0}
-html.mob #cd .cd-steps{gap:8px}
-html.mob #cd .cd-steps li{padding:6px 7px 6px;font-size:13.5px;line-height:1.25}
-html.mob #cd .cd-steps li .n{width:20px;height:20px;margin-bottom:3px;font-size:12px}
-html.mob #cd .cd-steps li .ar{margin-top:1px}
-html.mob #cd .cd-wide .cd-q{top:-2px}
-html.mob #cd .cd-wide .cd-q{display:flex;align-items:flex-start;gap:8px}
-html.mob #cd .cd-wide .cd-q .cd-qhead{flex:none;margin:0}
-html.mob #cd .cd-wide .cd-q .cd-qtext{flex:1;min-width:0}
-html.mob #cd .cd-email .cd-a{top:46px!important}
-html.mob #cd .cd-email .cd-mail{display:flex;flex-direction:column}
-html.mob #cd .cd-email .cd-mail .cd-row{margin-top:auto;margin-bottom:4px}
-html.mob #cd .cd-email .cd-side{gap:4px}
-html.mob #cd .cd-email .cd-checks:not([hidden]){display:flex;flex-direction:column;justify-content:space-between;flex:1;padding-bottom:4px}
-html.mob #cd .cd-sum h2{margin:8px 0 2px;font-size:24px}
-html.mob #cd .cd-badge{width:44px;height:44px}
-html.mob #chl .ch-title{width:380px;height:46px}
-html.mob #chl .ch-instr{left:380px;height:46px}
-html.mob #chl .ch-home{top:8px}
-html.mob #chl .ch-goal{top:46px;height:40px}
-html.mob #chl .ch-task{top:90px}
-html.mob #chl .ch-full{top:114px}
-html.mob #chl .ch-ta{top:116px;width:450px;height:192px}
-html.mob #chl .ch-side{top:116px;width:290px;height:192px}
-html.mob #chl .ch-foot{height:48px}
-html.mob #chl .ch-done{top:86px}
+:where(html.mob) #cd .cd-opts .cd-trin{margin:-2px 6px 2px}
+:where(html.mob) #cd .cd-trpop{display:none!important}
+:where(html.mob) #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px}
+:where(html.mob) #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
+:where(html.mob) #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:40px;height:40px}
+:where(html.mob) #cd .cd-sum>h2{grid-column:2;grid-row:1;justify-self:start;margin:0}
+:where(html.mob) #cd .cd-sum .sc{margin-top:6px;font-size:13px}
+:where(html.mob) #cd .cd-sum .sc .ar{display:inline;margin:0 10px 0 0}
+:where(html.mob) #cd .cd-sum .sc .ar:before{content:"|";margin-left:10px;color:#8a9bb0}
+:where(html.mob) #cd .cd-sum .cd-row{margin-top:8px}
+:where(html.mob) #cd .cd-sum .cd-btn{padding:1px 16px;line-height:1.35;font-size:15px}
+:where(html.mob) #cd .cd-sum .cd-dlrow{margin-top:6px}
+:where(html.mob) #cd .cd-sum .cd-dlrow .cd-btn{height:30px;padding:0 18px;align-items:center}
+:where(html.mob) #cd .cd-sum.on{padding-bottom:16px}
+:where(html.mob) #cd .cd-sum .cd-dlrow .cd-card{width:172px;justify-content:center;padding:0 10px}
+:where(html.mob) #cd .cd-q .cd-fb{margin-top:10px}
+:where(html.mob) #cd .cd-form .cd-row{flex-wrap:nowrap;align-items:center;margin-top:4px}
+:where(html.mob) #cd .cd-form .cd-fbline{flex:1 1 auto;min-width:0;font-size:12px;line-height:1.3}
+:where(html.mob) #cd .cd-recnote{font-size:11px;line-height:1.25}
+:where(html.mob) #cd .cd-rec .cd-a{gap:5px}
+:where(html.mob) #cd .cd-q{right:18px;top:10px;width:350px;bottom:4px}
+:where(html.mob) #cd .cd-a{left:16px;top:10px;width:380px;bottom:4px}
+:where(html.mob) #cd .cd-opts{gap:6px}
+:where(html.mob) #cd .cd-opt{min-height:38px;padding-top:6px;padding-bottom:6px}
+:where(html.mob) #cd .cd-fb{margin-top:6px}
+:where(html.mob) #cd .cd-foot{height:38px}
+:where(html.mob) #cd .cd-nav{top:5px;height:27px;font-size:15px}
+:where(html.mob) #cd .cd-fs{top:5px;width:28px;height:28px}
+:where(html.mob) #cd .cd-dots{top:12px}
+:where(html.mob) #cd .cd-wide .cd-a{top:36px}
+:where(html.mob) #cd .cd-wide .cd-q,:where(html.mob) #cd .cd-wide .cd-a{overflow:visible}
+:where(html.mob) #cd .cd-field{position:relative}
+:where(html.mob) #cd .cd-qtext{position:relative}
+:where(html.mob) #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+:where(html.mob) #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
+:where(html.mob) #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
+:where(html.mob) #cd .cd-email .cd-mail{width:404px}
+:where(html.mob) #cd .cd-email .cd-side{width:338px;gap:3px}
+:where(html.mob) #cd .cd-email .cd-tawrap,:where(html.mob) #cd .cd-email .cd-ta{height:68px}
+:where(html.mob) #cd .cd-email .cd-chk{line-height:15px;padding:0}
+:where(html.mob) #cd .cd-tawrap,:where(html.mob) #cd .cd-ta{height:74px}
+:where(html.mob) #cd .cd-form .cd-grid{row-gap:1px}
+:where(html.mob) #cd .cd-form .cd-row{margin-top:3px}
+:where(html.mob) #cd .cd-form .cd-btn{height:28px}
+:where(html.mob) #cd .cd-field .cd-tr{height:18px;width:20px}
+:where(html.mob) #cd .cd-in{height:24px}
+:where(html.mob) #cd .cd-rec .cd-a{gap:8px;padding-top:0}
+:where(html.mob) #cd .cd-steps{gap:8px}
+:where(html.mob) #cd .cd-steps li{padding:6px 7px 6px;font-size:13.5px;line-height:1.25}
+:where(html.mob) #cd .cd-steps li .n{width:20px;height:20px;margin-bottom:3px;font-size:12px}
+:where(html.mob) #cd .cd-steps li .ar{margin-top:1px}
+:where(html.mob) #cd .cd-wide .cd-q{top:-2px}
+:where(html.mob) #cd .cd-wide .cd-q{display:flex;align-items:flex-start;gap:8px}
+:where(html.mob) #cd .cd-wide .cd-q .cd-qhead{flex:none;margin:0}
+:where(html.mob) #cd .cd-wide .cd-q .cd-qtext{flex:1;min-width:0}
+:where(html.mob) #cd .cd-email .cd-a{top:46px!important}
+:where(html.mob) #cd .cd-email .cd-mail{display:flex;flex-direction:column}
+:where(html.mob) #cd .cd-email .cd-mail .cd-row{margin-top:auto;margin-bottom:4px}
+:where(html.mob) #cd .cd-email .cd-side{gap:4px}
+:where(html.mob) #cd .cd-email .cd-checks:not([hidden]){display:flex;flex-direction:column;justify-content:space-between;flex:1;padding-bottom:4px}
+:where(html.mob) #cd .cd-sum h2{margin:8px 0 2px;font-size:24px}
+:where(html.mob) #cd .cd-badge{width:44px;height:44px}
+:where(html.mob) #chl .ch-title{width:380px;height:46px}
+:where(html.mob) #chl .ch-instr{left:380px;height:46px}
+:where(html.mob) #chl .ch-home{top:8px}
+:where(html.mob) #chl .ch-goal{top:46px;height:40px}
+:where(html.mob) #chl .ch-task{top:90px}
+:where(html.mob) #chl .ch-full{top:114px}
+:where(html.mob) #chl .ch-ta{top:116px;width:450px;height:192px}
+:where(html.mob) #chl .ch-side{top:116px;width:290px;height:192px}
+:where(html.mob) #chl .ch-foot{height:48px}
+:where(html.mob) #chl .ch-done{top:86px}
 </style>
 <script>window.CD_INLINE_TR = true;</script>
 <style id="solo-phone">html.mob #cd .cd-title{width:320px!important;justify-content:flex-start;padding-top:4px;gap:0}html.mob #cd .cd-title .t2{max-width:100%;margin-top:5px}html.mob #cd .cd-goal .ar{font-size:16.5px}</style>
@@ -783,8 +787,9 @@ html.solo.mob .main-btn{left:0;top:308px;width:780px;height:52px}
 html.solo.mob .card-btn{top:58px;margin-left:0}
 html.solo.nocard .card-btn,html.solo.nocard #cd .cd-card{display:none!important}
 html.solo #cd .cd-home{display:none!important}
+html.solo.nodl #cd .cd-dl,html.solo.nodl #cd .cd-dl2{display:none!important}
 /* no focus ring on the first answer when a task opens (it is focused automatically) */
-html.solo #cd .cd-opt:focus,html.solo #cd .cd-opt:focus-visible{outline:none!important}
+html.solo #cd .cd-opt:focus,html.solo #cd .cd-opt:focus-visible,html.solo #cd .cd-btn:focus,html.solo #cd .cd-btn:focus-visible{outline:none!important}
 /* no start screen ever: the landing parts of the gate never show (no flash of the menu while the file opens) */
 html.solo #stage>.hdr-unit,html.solo #stage>.hdr-title,html.solo #stage>.cover,html.solo #stage>.main-btn,html.solo #stage>.fs-btn,html.solo #stage>.hdr-rule,html.solo #stage>.card-btn,html.solo #stage>.rs-pop,html.solo #stage>.unit-logo{display:none!important}
 html.solo #cd .cd-instr{padding-right:14px}
@@ -1598,6 +1603,7 @@ const Cando = (function(){
         d2.onclick = () => pt.type === "form" ? Products.openEmployee((mine().form) || {})
                                              : Products.openEmail(((mine().mail) || {}).subject || "", ((mine().mail) || {}).body || "", pt); }
       const scored = T.filter(t => !t.product && t.type !== "record"), first = scored.filter(t => t.first).length;
+      $c(".cd-sum .sc").hidden = !scored.length;   /* product only: no score line */
       $c(".cd-sum .sc").innerHTML = `תשובות נכונות בניסיון הראשון: ${first} מתוך ${scored.length}<span class="ar" lang="ar">الإجابات الصحيحة من المحاولة الأولى: ${first} من ${scored.length}</span>`;
       play("ok");
     }
@@ -2439,12 +2445,12 @@ if (q.get("demo") === "1"){
    activity+Can Do: הבא / סיימו / "انتقلوا إلى مهمّة Can Do" → the Can Do; "السابق" on its first task → back to the activity
    Can Do only    : the Can Do stays open; "סיימו" saves and shows the summary again */
 (function(){
-  var PARTS = {"activity": true, "cando": false, "product": false, "card": false}, A = byId("a1");
+  var PARTS = {"activity": true, "cando": false, "product": false, "card": false, "download": true, "frame": false}, A = byId("a1");
   function toCando(){ closeFrame(); Cando.open(A, function(){ toCando(); }); }
   function toActivity(){ var r = document.getElementById("cd"); if (r) r.classList.remove("open"); launch(A); }
   window.__soloBack = PARTS.activity ? toActivity : null;
   /* every way out of the activity leads to the Can Do (or back into the activity) */
-  closeActivity = function(){ if (PARTS.cando) toCando(); else toActivity(); };
+  closeActivity = function(){ if (PARTS.frame) toCando(); else toActivity(); };
   Gate.close = closeActivity;
   /* after the whole page is parsed – the embedded activity comes after this script */
   var start = function(){ if (PARTS.activity) toActivity(); else toCando(); };

@@ -645,6 +645,10 @@ html:not(.mob) #cd .cd-field,html:not(.mob) #cd .cd-qtext{position:relative}
 html:not(.mob) #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
 html:not(.mob) #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
 html:not(.mob) #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
+html:not(.mob) #cd .cd-wide .cd-a{top:38px}
+html:not(.mob) #cd .cd-form .cd-grid{row-gap:2px}
+html:not(.mob) #cd .cd-form .cd-row{margin-top:5px}
+html:not(.mob) #cd .cd-form .cd-btn{height:28px}
 html:not(.mob) #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px 16px}
 html:not(.mob) #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
 html:not(.mob) #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:44px;height:44px}
@@ -655,116 +659,116 @@ html:not(.mob) #cd .cd-sum .cd-dlrow{margin-top:8px}
 html:not(.mob) #cd .cd-sum .cd-dlrow .cd-card{min-width:180px;justify-content:center}
 </style>
 <style id="mob-css">
-html.mob #stage{width:780px;height:360px}
-html.mob .hdr-unit{width:380px;height:46px;font-size:22px}
-html.mob .hdr-title{left:381px;width:399px;height:46px;font-size:19px}
-html.mob .hdr-title .ar{font-size:19px}
-html.mob .menu{top:46px;width:380px;height:314px}
-html.mob .divider{left:380px;height:360px}
-html.mob .hdr-rule{top:46px;width:780px}
-html.mob .card-btn{top:56px;margin-left:190px;height:30px;padding:0 13px;gap:6px}
-html.mob .card-btn .ar{font-size:12px}
-html.mob .card-btn svg{width:15px;height:15px}
-html.mob .cover{left:381px;top:47px;width:399px;height:261px}
-html.mob .main-btn{left:381px;top:308px;width:399px;height:52px}
-html.mob .lbl-act{font-size:17.5px;line-height:20px}
-html.mob .dot-wrap,html.mob .dot{width:34px;height:34px}
-html.mob .dot-wrap{margin:-17px 0 0 -17px}
-html.mob .dot{font-size:16px}
-html.mob .fs-btn{top:320px}
-html.mob .fs-btn.rs-btn{top:284px}
-html.mob .no-fs-btn .fs-btn.rs-btn{top:320px}
-html.mob #frameBox{width:780px;height:360px}
-html.mob #cd,html.mob #chl{width:780px;height:360px}
-html.mob #cd .cd-title{height:46px;width:320px}
-html.mob #cd .cd-instr{right:320px;height:46px;left:320px!important;padding-left:10px!important}
-html.mob #cd .cd-home{top:8px}
-html.mob #cd .cd-goal{top:46px;height:38px}
-html.mob #cd .cd-goal .he{font-size:13.5px}
-html.mob #cd .cd-goal .ar{font-size:15.5px;line-height:1.3}
-html.mob #cd .cd-goal.two{height:56px}
-html.mob #cd .cd-goal.two .tx{row-gap:3px;line-height:1.35}
-html.mob #cd .cd-body{top:95px;height:227px}
-html.mob #cd .cd-goal.two ~ .cd-body{top:113px;height:209px}
-html.mob #cd .cd-goal .ic{background:#2E9E5B}
-html.mob #cd .cd-goal.two{justify-content:flex-start}
-html.mob #cd .cd-goal.two .tx{align-items:flex-start!important;text-align:right}
-html.mob #cd .cd-goal.two .tx>span{text-align:right}
-html.mob #cd .cd-q,html.mob #cd .cd-a{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-html.mob #cd .cd-trin{background:#fff;border:1.5px solid #376092;border-radius:8px;padding:4px 10px 5px;margin:4px 0 2px;
+:where(html.mob) #stage{width:780px;height:360px}
+:where(html.mob) .hdr-unit{width:380px;height:46px;font-size:22px}
+:where(html.mob) .hdr-title{left:381px;width:399px;height:46px;font-size:19px}
+:where(html.mob) .hdr-title .ar{font-size:19px}
+:where(html.mob) .menu{top:46px;width:380px;height:314px}
+:where(html.mob) .divider{left:380px;height:360px}
+:where(html.mob) .hdr-rule{top:46px;width:780px}
+:where(html.mob) .card-btn{top:56px;margin-left:190px;height:30px;padding:0 13px;gap:6px}
+:where(html.mob) .card-btn .ar{font-size:12px}
+:where(html.mob) .card-btn svg{width:15px;height:15px}
+:where(html.mob) .cover{left:381px;top:47px;width:399px;height:261px}
+:where(html.mob) .main-btn{left:381px;top:308px;width:399px;height:52px}
+:where(html.mob) .lbl-act{font-size:17.5px;line-height:20px}
+:where(html.mob) .dot-wrap,:where(html.mob) .dot{width:34px;height:34px}
+:where(html.mob) .dot-wrap{margin:-17px 0 0 -17px}
+:where(html.mob) .dot{font-size:16px}
+:where(html.mob) .fs-btn{top:320px}
+:where(html.mob) .fs-btn.rs-btn{top:284px}
+:where(html.mob) .no-fs-btn .fs-btn.rs-btn{top:320px}
+:where(html.mob) #frameBox{width:780px;height:360px}
+:where(html.mob) #cd,:where(html.mob) #chl{width:780px;height:360px}
+:where(html.mob) #cd .cd-title{height:46px;width:320px}
+:where(html.mob) #cd .cd-instr{right:320px;height:46px;left:320px!important;padding-left:10px!important}
+:where(html.mob) #cd .cd-home{top:8px}
+:where(html.mob) #cd .cd-goal{top:46px;height:38px}
+:where(html.mob) #cd .cd-goal .he{font-size:13.5px}
+:where(html.mob) #cd .cd-goal .ar{font-size:15.5px;line-height:1.3}
+:where(html.mob) #cd .cd-goal.two{height:56px}
+:where(html.mob) #cd .cd-goal.two .tx{row-gap:3px;line-height:1.35}
+:where(html.mob) #cd .cd-body{top:95px;height:227px}
+:where(html.mob) #cd .cd-goal.two ~ .cd-body{top:113px;height:209px}
+:where(html.mob) #cd .cd-goal .ic{background:#2E9E5B}
+:where(html.mob) #cd .cd-goal.two{justify-content:flex-start}
+:where(html.mob) #cd .cd-goal.two .tx{align-items:flex-start!important;text-align:right}
+:where(html.mob) #cd .cd-goal.two .tx>span{text-align:right}
+:where(html.mob) #cd .cd-q,:where(html.mob) #cd .cd-a{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+:where(html.mob) #cd .cd-trin{background:#fff;border:1.5px solid #376092;border-radius:8px;padding:4px 10px 5px;margin:4px 0 2px;
   font:500 14.5px/1.45 "Noto Sans Arabic",Arial,sans-serif;color:#1E1E1E;text-align:right;direction:rtl}
-html.mob #cd .cd-opts .cd-trin{margin:-2px 6px 2px}
-html.mob #cd .cd-trpop{display:none!important}
-html.mob #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px}
-html.mob #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
-html.mob #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:40px;height:40px}
-html.mob #cd .cd-sum>h2{grid-column:2;grid-row:1;justify-self:start;margin:0}
-html.mob #cd .cd-sum .sc{margin-top:6px;font-size:13px}
-html.mob #cd .cd-sum .sc .ar{display:inline;margin:0 10px 0 0}
-html.mob #cd .cd-sum .sc .ar:before{content:"|";margin-left:10px;color:#8a9bb0}
-html.mob #cd .cd-sum .cd-row{margin-top:8px}
-html.mob #cd .cd-sum .cd-btn{padding:1px 16px;line-height:1.35;font-size:15px}
-html.mob #cd .cd-sum .cd-dlrow{margin-top:6px}
-html.mob #cd .cd-sum .cd-dlrow .cd-btn{height:30px;padding:0 18px;align-items:center}
-html.mob #cd .cd-sum.on{padding-bottom:16px}
-html.mob #cd .cd-sum .cd-dlrow .cd-card{width:172px;justify-content:center;padding:0 10px}
-html.mob #cd .cd-q .cd-fb{margin-top:10px}
-html.mob #cd .cd-form .cd-row{flex-wrap:nowrap;align-items:center;margin-top:4px}
-html.mob #cd .cd-form .cd-fbline{flex:1 1 auto;min-width:0;font-size:12px;line-height:1.3}
-html.mob #cd .cd-recnote{font-size:11px;line-height:1.25}
-html.mob #cd .cd-rec .cd-a{gap:5px}
-html.mob #cd .cd-q{right:18px;top:10px;width:350px;bottom:4px}
-html.mob #cd .cd-a{left:16px;top:10px;width:380px;bottom:4px}
-html.mob #cd .cd-opts{gap:6px}
-html.mob #cd .cd-opt{min-height:38px;padding-top:6px;padding-bottom:6px}
-html.mob #cd .cd-fb{margin-top:6px}
-html.mob #cd .cd-foot{height:38px}
-html.mob #cd .cd-nav{top:5px;height:27px;font-size:15px}
-html.mob #cd .cd-fs{top:5px;width:28px;height:28px}
-html.mob #cd .cd-dots{top:12px}
-html.mob #cd .cd-wide .cd-a{top:36px}
-html.mob #cd .cd-wide .cd-q,html.mob #cd .cd-wide .cd-a{overflow:visible}
-html.mob #cd .cd-field{position:relative}
-html.mob #cd .cd-qtext{position:relative}
-html.mob #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
-html.mob #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
-html.mob #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
-html.mob #cd .cd-email .cd-mail{width:404px}
-html.mob #cd .cd-email .cd-side{width:338px;gap:3px}
-html.mob #cd .cd-email .cd-tawrap,html.mob #cd .cd-email .cd-ta{height:68px}
-html.mob #cd .cd-email .cd-chk{line-height:15px;padding:0}
-html.mob #cd .cd-tawrap,html.mob #cd .cd-ta{height:74px}
-html.mob #cd .cd-form .cd-grid{row-gap:1px}
-html.mob #cd .cd-form .cd-row{margin-top:3px}
-html.mob #cd .cd-form .cd-btn{height:28px}
-html.mob #cd .cd-field .cd-tr{height:18px;width:20px}
-html.mob #cd .cd-in{height:24px}
-html.mob #cd .cd-rec .cd-a{gap:8px;padding-top:0}
-html.mob #cd .cd-steps{gap:8px}
-html.mob #cd .cd-steps li{padding:6px 7px 6px;font-size:13.5px;line-height:1.25}
-html.mob #cd .cd-steps li .n{width:20px;height:20px;margin-bottom:3px;font-size:12px}
-html.mob #cd .cd-steps li .ar{margin-top:1px}
-html.mob #cd .cd-wide .cd-q{top:-2px}
-html.mob #cd .cd-wide .cd-q{display:flex;align-items:flex-start;gap:8px}
-html.mob #cd .cd-wide .cd-q .cd-qhead{flex:none;margin:0}
-html.mob #cd .cd-wide .cd-q .cd-qtext{flex:1;min-width:0}
-html.mob #cd .cd-email .cd-a{top:46px!important}
-html.mob #cd .cd-email .cd-mail{display:flex;flex-direction:column}
-html.mob #cd .cd-email .cd-mail .cd-row{margin-top:auto;margin-bottom:4px}
-html.mob #cd .cd-email .cd-side{gap:4px}
-html.mob #cd .cd-email .cd-checks:not([hidden]){display:flex;flex-direction:column;justify-content:space-between;flex:1;padding-bottom:4px}
-html.mob #cd .cd-sum h2{margin:8px 0 2px;font-size:24px}
-html.mob #cd .cd-badge{width:44px;height:44px}
-html.mob #chl .ch-title{width:380px;height:46px}
-html.mob #chl .ch-instr{left:380px;height:46px}
-html.mob #chl .ch-home{top:8px}
-html.mob #chl .ch-goal{top:46px;height:40px}
-html.mob #chl .ch-task{top:90px}
-html.mob #chl .ch-full{top:114px}
-html.mob #chl .ch-ta{top:116px;width:450px;height:192px}
-html.mob #chl .ch-side{top:116px;width:290px;height:192px}
-html.mob #chl .ch-foot{height:48px}
-html.mob #chl .ch-done{top:86px}
+:where(html.mob) #cd .cd-opts .cd-trin{margin:-2px 6px 2px}
+:where(html.mob) #cd .cd-trpop{display:none!important}
+:where(html.mob) #cd .cd-sum.on{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:12px;row-gap:0;padding:0 30px}
+:where(html.mob) #cd .cd-sum>*{grid-column:1/-1;justify-self:center}
+:where(html.mob) #cd .cd-sum>.cd-badge{grid-column:1;grid-row:1;justify-self:end;align-self:center;background:#2E9E5B;width:40px;height:40px}
+:where(html.mob) #cd .cd-sum>h2{grid-column:2;grid-row:1;justify-self:start;margin:0}
+:where(html.mob) #cd .cd-sum .sc{margin-top:6px;font-size:13px}
+:where(html.mob) #cd .cd-sum .sc .ar{display:inline;margin:0 10px 0 0}
+:where(html.mob) #cd .cd-sum .sc .ar:before{content:"|";margin-left:10px;color:#8a9bb0}
+:where(html.mob) #cd .cd-sum .cd-row{margin-top:8px}
+:where(html.mob) #cd .cd-sum .cd-btn{padding:1px 16px;line-height:1.35;font-size:15px}
+:where(html.mob) #cd .cd-sum .cd-dlrow{margin-top:6px}
+:where(html.mob) #cd .cd-sum .cd-dlrow .cd-btn{height:30px;padding:0 18px;align-items:center}
+:where(html.mob) #cd .cd-sum.on{padding-bottom:16px}
+:where(html.mob) #cd .cd-sum .cd-dlrow .cd-card{width:172px;justify-content:center;padding:0 10px}
+:where(html.mob) #cd .cd-q .cd-fb{margin-top:10px}
+:where(html.mob) #cd .cd-form .cd-row{flex-wrap:nowrap;align-items:center;margin-top:4px}
+:where(html.mob) #cd .cd-form .cd-fbline{flex:1 1 auto;min-width:0;font-size:12px;line-height:1.3}
+:where(html.mob) #cd .cd-recnote{font-size:11px;line-height:1.25}
+:where(html.mob) #cd .cd-rec .cd-a{gap:5px}
+:where(html.mob) #cd .cd-q{right:18px;top:10px;width:350px;bottom:4px}
+:where(html.mob) #cd .cd-a{left:16px;top:10px;width:380px;bottom:4px}
+:where(html.mob) #cd .cd-opts{gap:6px}
+:where(html.mob) #cd .cd-opt{min-height:38px;padding-top:6px;padding-bottom:6px}
+:where(html.mob) #cd .cd-fb{margin-top:6px}
+:where(html.mob) #cd .cd-foot{height:38px}
+:where(html.mob) #cd .cd-nav{top:5px;height:27px;font-size:15px}
+:where(html.mob) #cd .cd-fs{top:5px;width:28px;height:28px}
+:where(html.mob) #cd .cd-dots{top:12px}
+:where(html.mob) #cd .cd-wide .cd-a{top:36px}
+:where(html.mob) #cd .cd-wide .cd-q,:where(html.mob) #cd .cd-wide .cd-a{overflow:visible}
+:where(html.mob) #cd .cd-field{position:relative}
+:where(html.mob) #cd .cd-qtext{position:relative}
+:where(html.mob) #cd .cd-trin.fl{position:absolute;z-index:12;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+:where(html.mob) #cd .cd-trin.fl.f{top:100%;right:0;left:0;margin-top:2px;font-size:13px;padding:3px 8px}
+:where(html.mob) #cd .cd-trin.fl.q{bottom:100%;right:0;width:max-content;max-width:100%;margin-bottom:3px;font-size:13.5px;padding:2px 10px}
+:where(html.mob) #cd .cd-email .cd-mail{width:404px}
+:where(html.mob) #cd .cd-email .cd-side{width:338px;gap:3px}
+:where(html.mob) #cd .cd-email .cd-tawrap,:where(html.mob) #cd .cd-email .cd-ta{height:68px}
+:where(html.mob) #cd .cd-email .cd-chk{line-height:15px;padding:0}
+:where(html.mob) #cd .cd-tawrap,:where(html.mob) #cd .cd-ta{height:74px}
+:where(html.mob) #cd .cd-form .cd-grid{row-gap:1px}
+:where(html.mob) #cd .cd-form .cd-row{margin-top:3px}
+:where(html.mob) #cd .cd-form .cd-btn{height:28px}
+:where(html.mob) #cd .cd-field .cd-tr{height:18px;width:20px}
+:where(html.mob) #cd .cd-in{height:24px}
+:where(html.mob) #cd .cd-rec .cd-a{gap:8px;padding-top:0}
+:where(html.mob) #cd .cd-steps{gap:8px}
+:where(html.mob) #cd .cd-steps li{padding:6px 7px 6px;font-size:13.5px;line-height:1.25}
+:where(html.mob) #cd .cd-steps li .n{width:20px;height:20px;margin-bottom:3px;font-size:12px}
+:where(html.mob) #cd .cd-steps li .ar{margin-top:1px}
+:where(html.mob) #cd .cd-wide .cd-q{top:-2px}
+:where(html.mob) #cd .cd-wide .cd-q{display:flex;align-items:flex-start;gap:8px}
+:where(html.mob) #cd .cd-wide .cd-q .cd-qhead{flex:none;margin:0}
+:where(html.mob) #cd .cd-wide .cd-q .cd-qtext{flex:1;min-width:0}
+:where(html.mob) #cd .cd-email .cd-a{top:46px!important}
+:where(html.mob) #cd .cd-email .cd-mail{display:flex;flex-direction:column}
+:where(html.mob) #cd .cd-email .cd-mail .cd-row{margin-top:auto;margin-bottom:4px}
+:where(html.mob) #cd .cd-email .cd-side{gap:4px}
+:where(html.mob) #cd .cd-email .cd-checks:not([hidden]){display:flex;flex-direction:column;justify-content:space-between;flex:1;padding-bottom:4px}
+:where(html.mob) #cd .cd-sum h2{margin:8px 0 2px;font-size:24px}
+:where(html.mob) #cd .cd-badge{width:44px;height:44px}
+:where(html.mob) #chl .ch-title{width:380px;height:46px}
+:where(html.mob) #chl .ch-instr{left:380px;height:46px}
+:where(html.mob) #chl .ch-home{top:8px}
+:where(html.mob) #chl .ch-goal{top:46px;height:40px}
+:where(html.mob) #chl .ch-task{top:90px}
+:where(html.mob) #chl .ch-full{top:114px}
+:where(html.mob) #chl .ch-ta{top:116px;width:450px;height:192px}
+:where(html.mob) #chl .ch-side{top:116px;width:290px;height:192px}
+:where(html.mob) #chl .ch-foot{height:48px}
+:where(html.mob) #chl .ch-done{top:86px}
 </style>
 <script>window.CD_INLINE_TR = true;</script>
 <style id="solo-phone">html.mob #cd .cd-title{width:320px!important;justify-content:flex-start;padding-top:4px;gap:0}html.mob #cd .cd-title .t2{max-width:100%;margin-top:5px}html.mob #cd .cd-goal .ar{font-size:16.5px}</style>
@@ -783,8 +787,9 @@ html.solo.mob .main-btn{left:0;top:308px;width:780px;height:52px}
 html.solo.mob .card-btn{top:58px;margin-left:0}
 html.solo.nocard .card-btn,html.solo.nocard #cd .cd-card{display:none!important}
 html.solo #cd .cd-home{display:none!important}
+html.solo.nodl #cd .cd-dl,html.solo.nodl #cd .cd-dl2{display:none!important}
 /* no focus ring on the first answer when a task opens (it is focused automatically) */
-html.solo #cd .cd-opt:focus,html.solo #cd .cd-opt:focus-visible{outline:none!important}
+html.solo #cd .cd-opt:focus,html.solo #cd .cd-opt:focus-visible,html.solo #cd .cd-btn:focus,html.solo #cd .cd-btn:focus-visible{outline:none!important}
 /* no start screen ever: the landing parts of the gate never show (no flash of the menu while the file opens) */
 html.solo #stage>.hdr-unit,html.solo #stage>.hdr-title,html.solo #stage>.cover,html.solo #stage>.main-btn,html.solo #stage>.fs-btn,html.solo #stage>.hdr-rule,html.solo #stage>.card-btn,html.solo #stage>.rs-pop,html.solo #stage>.unit-logo{display:none!important}
 html.solo #cd .cd-instr{padding-right:14px}
@@ -850,88 +855,90 @@ const UNIT = {
      dialog – שיחה קצרה עם שורה חסרה (t:null) + תשובות.
      write  – כתיבה חופשית + רשימת בדיקה עצמית (עם זיהוי מילים) + תשובה לדוגמה.
    ================================================================ */
-const CANDO = { a1: {
- "level": "A1–A2",
- "desc": {
-  "en": "Vocabulary range",
-  "he": "אוצר מילים",
-  "ar": "المفردات"
- },
- "he": "אני יכול/ה להבין ולבחור מילים מעולם העבודה שמתאימות למצב.",
- "ar": "أستطيع أن أفهم وأختار كلمات من عالم العمل تناسب الموقف.",
- "instr": "اختاروا الموقف أو الكلمة المناسبة.",
- "tasks": [
-  {
-   "type": "choice",
-   "q": "באיזה מצב מדברים על „תלוש שכר”?",
-   "qa": "في أيّ موقف نتحدّث عن «قسيمة الراتب»؟",
-   "opts": [
-    {
-     "t": "כשבודקים כמה כסף קיבלנו החודש ועל כמה שעות.",
-     "a": "عندما نفحص كم مالًا حصلنا عليه هذا الشهر وعن كم ساعة.",
-     "ok": true,
-     "fb": "صحيح: في «תלוש שכר» نرى الراتب والساعات والتفاصيل كل شهر."
-    },
-    {
-     "t": "כשמבקשים יום חופש מהמנהלת.",
-     "a": "عندما نطلب يوم إجازة من المديرة.",
-     "fb": "لطلب إجازة نتحدّث عن «יום חופש»، وليس عن قسيمة الراتب."
-    },
-    {
-     "t": "כשמכירים עובדים חדשים בערב גיבוש.",
-     "a": "عندما نتعرّف إلى موظفين جدد في أمسية التعارف.",
-     "fb": "في أمسية التعارف نتعرّف إلى الناس – لا علاقة لذلك بقسيمة الراتب."
-    }
-   ]
+const CANDO = {
+ "a1": {
+  "level": "A1–A2",
+  "desc": {
+   "en": "Vocabulary range",
+   "he": "אוצר מילים",
+   "ar": "المفردات"
   },
-  {
-   "type": "choice",
-   "q": "מתי אפשר להגיד „נעדרתי מהעבודה”?",
-   "qa": "متى يمكن أن نقول «تغيّبت عن العمل»؟",
-   "opts": [
-    {
-     "t": "כשלא הגעתי לעבודה כי הייתי חולה.",
-     "a": "عندما لم أحضر إلى العمل لأنّي كنت مريضًا.",
-     "ok": true,
-     "fb": "صحيح: «נעדר» = غائب، لم يحضر."
-    },
-    {
-     "t": "כשהגעתי לעבודה מוקדם בבוקר.",
-     "a": "عندما وصلت إلى العمل مبكرًا في الصباح.",
-     "fb": "العكس: وصلتم إلى العمل، إذن لم تتغيّبوا."
-    },
-    {
-     "t": "כשעבדתי שעות נוספות.",
-     "a": "عندما عملت ساعات إضافية.",
-     "fb": "من يعمل ساعات إضافية موجود في العمل، وليس غائبًا."
-    }
-   ]
-  },
-  {
-   "type": "choice",
-   "q": "בטופס כותבים מספר טלפון של בן משפחה. לאן החברה תתקשר אם יש תאונה? „זה הטלפון לשעת ___.”",
-   "qa": "في الاستمارة نكتب رقم هاتف أحد أفراد العائلة. إلى أين ستتّصل الشركة إذا حدث حادث؟ «هذا هو الهاتف لحالة ___.»",
-   "opts": [
-    {
-     "t": "חירום",
-     "a": "الطوارئ",
-     "ok": true,
-     "fb": "صحيح: «שעת חירום» = حالة طوارئ."
-    },
-    {
-     "t": "חופש",
-     "a": "الإجازة",
-     "fb": "«חופש» = إجازة. في الحادث نحتاج إلى رقم للطوارئ."
-    },
-    {
-     "t": "גיבוש",
-     "a": "التعارف",
-     "fb": "«גיבוש» مرتبط بأمسية التعارف، وليس بالحوادث."
-    }
-   ]
-  }
- ]
-} };
+  "he": "אני יכול/ה להבין ולבחור מילים מעולם העבודה שמתאימות למצב.",
+  "ar": "أستطيع أن أفهم وأختار كلمات من عالم العمل تناسب الموقف.",
+  "instr": "اختاروا الموقف أو الكلمة المناسبة.",
+  "tasks": [
+   {
+    "type": "choice",
+    "q": "באיזה מצב מדברים על „תלוש שכר”?",
+    "qa": "في أيّ موقف نتحدّث عن «قسيمة الراتب»؟",
+    "opts": [
+     {
+      "t": "כשבודקים כמה כסף קיבלנו החודש ועל כמה שעות.",
+      "a": "عندما نفحص كم مالًا حصلنا عليه هذا الشهر وعن كم ساعة.",
+      "ok": true,
+      "fb": "صحيح: في «תלוש שכר» نرى الراتب والساعات والتفاصيل كل شهر."
+     },
+     {
+      "t": "כשמבקשים יום חופש מהמנהלת.",
+      "a": "عندما نطلب يوم إجازة من المديرة.",
+      "fb": "لطلب إجازة نتحدّث عن «יום חופש»، وليس عن قسيمة الراتب."
+     },
+     {
+      "t": "כשמכירים עובדים חדשים בערב גיבוש.",
+      "a": "عندما نتعرّف إلى موظفين جدد في أمسية التعارف.",
+      "fb": "في أمسية التعارف نتعرّف إلى الناس – لا علاقة لذلك بقسيمة الراتب."
+     }
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "מתי אפשר להגיד „נעדרתי מהעבודה”?",
+    "qa": "متى يمكن أن نقول «تغيّبت عن العمل»؟",
+    "opts": [
+     {
+      "t": "כשלא הגעתי לעבודה כי הייתי חולה.",
+      "a": "عندما لم أحضر إلى العمل لأنّي كنت مريضًا.",
+      "ok": true,
+      "fb": "صحيح: «נעדר» = غائب، لم يحضر."
+     },
+     {
+      "t": "כשהגעתי לעבודה מוקדם בבוקר.",
+      "a": "عندما وصلت إلى العمل مبكرًا في الصباح.",
+      "fb": "العكس: وصلتم إلى العمل، إذن لم تتغيّبوا."
+     },
+     {
+      "t": "כשעבדתי שעות נוספות.",
+      "a": "عندما عملت ساعات إضافية.",
+      "fb": "من يعمل ساعات إضافية موجود في العمل، وليس غائبًا."
+     }
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "בטופס כותבים מספר טלפון של בן משפחה. לאן החברה תתקשר אם יש תאונה? „זה הטלפון לשעת ___.”",
+    "qa": "في الاستمارة نكتب رقم هاتف أحد أفراد العائلة. إلى أين ستتّصل الشركة إذا حدث حادث؟ «هذا هو الهاتف لحالة ___.»",
+    "opts": [
+     {
+      "t": "חירום",
+      "a": "الطوارئ",
+      "ok": true,
+      "fb": "صحيح: «שעת חירום» = حالة طوارئ."
+     },
+     {
+      "t": "חופש",
+      "a": "الإجازة",
+      "fb": "«חופש» = إجازة. في الحادث نحتاج إلى رقم للطوارئ."
+     },
+     {
+      "t": "גיבוש",
+      "a": "التعارف",
+      "fb": "«גיבוש» مرتبط بأمسية التعارف، وليس بالحوادث."
+     }
+    ]
+   }
+  ]
+ }
+};
 
 const SFX = {"ok": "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VSjL7CvUT4VfCmgpsF8F8K8G8F4FcCvBfi+FVUxBTUUz//sSxMqCBJgvFC3k4wCEhCS1nBRcLjEwMC4xVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//sQxNGDhEgtFi1mApCRBCIBreSAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/+xLE14IEGBknoWHgIGyDJfAXnBZVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/+xDE44JEVCEXIeWA4HWEIuRsCCRVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/7EsTtAkZYIQjE5OEIp4QhIMeYUFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/7EMTog8UkUO4DCGwIAAA0gAAABFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVEFHZmMxNWY5NGRkMGZmZTAwAAAAAAAAAAAAAAAAAAAAYzE3MDdlOTI2Njg5MzhjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=", "wrong": "//sQxAACQ3QAyqCERyCMhiBAgA0AAO4Hm3d2g3+LCYwDgsLGQI360GQiKkDYJipA0EcJvy6OgAIDu+4GYRCZTXBN8MB5bygnLnyjp+riecBAEHB9BYAE4WwnB0NBKxNyXroW8hZ1s8j/+xLECgAGtHMeVPGACLKKqIMxAADylNAAh0vYQc+UDM03NwMX09ET8nTCfHIXHqmanEXMgf87Sl0gUYGQSrij3VoBd0MY3XuwuFGtrhaasQUHAGIQ213pGiBEZj9sxt9BP/rVKMf8RnL/+xDEAoAFAFVaGPSACK8HrKuSYAD4wZjnXpmhP4w7ltSQCeQWFRBGDdGxVOWfNrM6JWY6T/BJ84PRAIKtAAXEwLEB8TkKxOhVo+E0ZL2yjBo1BIPeanYlGMpB8maYLpH6fX+tlAIF2f/7EsQCAAT8P2CnmYSIqIdttJMkkEd6QW04ZQcfJJBDwu1fguYLzZI/A7de9FoD+qWkchjSN931qZKFlAAAucAAIQCADHzogtYwy3hu9aVO83ldyV9gKpp2AMQrZ4y7r0b2j8t5Ax8AMf/7EMQDAEUkX2smDFCAqAxsAPYkYABUkNyU+lfM0yXwaQX+CFe9ZI4cHFtPKMnd2YgMpa6Mrrq02OMYZyKgYsp2CBCcqA7gtxGoGwYKrREwgG4D6V+6rbq+4vBldOeKlFXXqoAAAlKg//sSxAKBRShhYKYYcEilC+wY9Iy4CSU8EaRDiJLOmocNcpOCkuCFCY2B4lEzZzsOGuLBtQhD5XdWxQI6EkARUdDGkJkNYsyC68OKwOOE5e8MoTrCFW8lzW0kCMO4IyrVWMF6bkcTSSJc//sQxAMAROQte6YgxDCTByvk9JhhgAFiOgmCoOQyqhog7iH+kGwczRxJ/ehSRSzQr/pANc+KoZAABEFOExhPAplEyLkSB4Pxth9AExc+rNwC0U9iQw2p13/v9aI0TxXR0CkQojROtjH/+xLEBoPEkGFYB7BlyJIK6sD0mHkxC3kSc1DFbDsVW+Zb4itI5HcGQyYxOXhGORcU2HUYxENqpsh8iIYhLBQyHuwoMI2krq2dzP1sL24am31lIDUvtBAsgu5deTAMEFK2lrwjk+xhydv/+xDEDABEeFlcBjBlyIsGbOSUmJl95CxTifbkRjtztQUZBAizSUHirAbeo3O02A2olzGkOMLhZFIW+r/dZJ3VTWn/xcszAAwAEj4Lh8yIFaewomwGEiCYKebSZb0stlBBFMBBcDkE3//7EsQSAESsO2kkpMTAiQbtpBSYGKF7diAh6McEZ4ZTTPhsqMAexpwHaGP1SWI31ImBdR8x3NMfepAABpaBYqumTDbxxjFRwrW6HVcRfhahTJeVVlTLKmQ0EHYegVApIgdlXiLAl8qwpP/7EMQYAERwZWamBFRAjots1MMJmPL+vAgwBHy+hxZqkCvak1GICjITRRfH1UhsQRzoL07MQlQ2RkCt0ScToxkdbhggcYK6EchrYVNFCgjMekHcQAMuThobiQORsCVhG8bSrChxVJOY//sSxB2ARIhjYgSwYcCMCqzkxIxwzUhVn+Z2cBkRS5NC1WEwAhwAKjAXiDAhOWyaGF+HqrV1mRxRpQtEsWJ7Y3WvU63233ciLFlXfBVG4oKDTqIHZq8caTDl9iXmHGBshnnnMcFHZsbs//sQxCOBRJw5ZSYkY4iNC+tA9gx5zKqGdRIFG6GKWB0tp3EQXN1o+hqA3qVKCUqSA/uM/zvyyuqtUjtoQAUeuB/VqSYXWtC9LsSgTzk6THY4KWpFW7fnLecKOhGC5l0FVYSfDvYXRwT/+xLEKIPEgFlYB7DDiJSL6oC2GDkrPmdHkYOMvVPinoYoZSkij5WK+w/yH6Jfi+X0OmYNEofC24PNqPJCl7wPsH3oRlERuYSIYLQB1O577OlIe3q06aF2eugeL+vF1MtoBRNf00Ksdjr/+xDELYHEmF9SB7DDiIiLahTEjYkrDxZtCxN4zbsfV6+KIsewKjDMC5ZdBiyvhYuZPAHOWydsnHDqWNYm9FDRrKbzi2KYO10DkxADAAALWAKjYDoiXYEJWEQQkYQkmNKsLOctespdFP/7EsQzgMR8WUwHsMOIjAupVMSMuNdjLHKDM09YOQgAGSVIaPHoiPOsoiFE8C7Pdqmh5ECGekw5prcj5QdsgNzEcx+3WhaiAC8AIDcIiKoE0grOEkgFpBFhTNZJKEfnhVYieZyNxLRi0v/7EMQ6AET0XUtEhFQAoAuoqMSM4OyRRfRcDBEkbySf8jmgQ08dEqhQrmRKfKQGjl3jovFsRWI1rsC7mXbCgsY2NYaw1BjFZcoAgMgAqcDWqsZuMKq/CJjXOBhWzbnYodaBdyqe9xzt//sSxDuARgxdOSYE1ACdi+VA9gy5W3/3FcfzruxAgAAAgS+uuaL+SV3QX/hPBXUm0eTCvBRX/aK71Prq06KC/0nVSAAEADNJDjpksqKtUGeVqKHP48rKSlRREtCxVk38euJqkpisyWlE//sQxDmARNQ3GsSMYyiSAGCwEIwBMJGoCF6fQFRQlSEhUz6HrEg9ILC4ZGICosSAvjBZTEFNRTMuMTAwLjFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMC7/+xLEPQBE3AL3AIxgCHeAFoQQjSgxVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMC7/+xDERIPAAAGkAAAAIAAANIAAAAQxVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwLv/7EsRuA8AAAaQAAAAgAAA0gAAABDFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwLv/7EMSYA8AAAaQAAAAgAAA0gAAABDFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDAu//sSxMGDwAABpAAAACAAADSAAAAEMVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDAu//sQxNYDwAABpAAAACAAADSAAAAEMVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMC7/+xLE1YPAAAGkAAAAIAAANIAAAAQxVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMC7/+xDE1gPAAAGkAAAAIAAANIAAAAQxVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwLv/7EsTVg8AAAaQAAAAgAAA0gAAABDFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/7EMTWA8AAAaQAAAAgAAA0gAAABFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//sSxNWDwAABpAAAACAAADSAAAAEVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//sQxNYDwAABpAAAACAAADSAAAAEVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/+xLE1YPAAAGkAAAAIAAANIAAAARVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/+xDE1gPAAAGkAAAAIAAANIAAAARVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVRBRzg3NzZjYThkNjI4ZjVkOQAAAAAAAAAAAAAAAAAAADJiYTkwYTRkMDBhY2M4YgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"};
 
@@ -1679,6 +1686,7 @@ const Cando = (function(){
         d2.onclick = () => pt.type === "form" ? Products.openEmployee((mine().form) || {})
                                              : Products.openEmail(((mine().mail) || {}).subject || "", ((mine().mail) || {}).body || "", pt); }
       const scored = T.filter(t => !t.product && t.type !== "record"), first = scored.filter(t => t.first).length;
+      $c(".cd-sum .sc").hidden = !scored.length;   /* product only: no score line */
       $c(".cd-sum .sc").innerHTML = `תשובות נכונות בניסיון הראשון: ${first} מתוך ${scored.length}<span class="ar" lang="ar">الإجابات الصحيحة من المحاولة الأولى: ${first} من ${scored.length}</span>`;
       play("ok");
     }
@@ -2520,12 +2528,12 @@ if (q.get("demo") === "1"){
    activity+Can Do: הבא / סיימו / "انتقلوا إلى مهمّة Can Do" → the Can Do; "السابق" on its first task → back to the activity
    Can Do only    : the Can Do stays open; "סיימו" saves and shows the summary again */
 (function(){
-  var PARTS = {"activity": false, "cando": true, "product": false, "card": true}, A = byId("a1");
+  var PARTS = {"activity": false, "cando": true, "product": false, "card": true, "download": true, "frame": true}, A = byId("a1");
   function toCando(){ closeFrame(); Cando.open(A, function(){ toCando(); }); }
   function toActivity(){ var r = document.getElementById("cd"); if (r) r.classList.remove("open"); launch(A); }
   window.__soloBack = PARTS.activity ? toActivity : null;
   /* every way out of the activity leads to the Can Do (or back into the activity) */
-  closeActivity = function(){ if (PARTS.cando) toCando(); else toActivity(); };
+  closeActivity = function(){ if (PARTS.frame) toCando(); else toActivity(); };
   Gate.close = closeActivity;
   /* after the whole page is parsed – the embedded activity comes after this script */
   var start = function(){ if (PARTS.activity) toActivity(); else toCando(); };
